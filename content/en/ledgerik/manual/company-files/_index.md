@@ -82,10 +82,11 @@ If you need the same company in two places, decide which copy is authoritative. 
 
 ## Editing the File With Another Tool
 
-Do not change a company file with an SQLite browser, a script or any other tool. Three things go wrong.
+Do not change a company file with an SQLite browser, a script or any other tool. Four things go wrong.
 
 - **The file can stop opening.** A file that carries anything but tables and indexes is refused: *"The file … is not a valid company file and cannot be opened."* One trigger or view added by a tool is enough, even when the data itself is right.
 - **Amounts are stored as whole numbers.** Each money value is held as an integer of 10⁻⁸ units, so writing `12.34` into an amount column stores a different figure, and the application then reports that figure without complaint.
 - **The edit leaves no trace.** Ledgerik writes its audit entries as you work through the app. An edit from outside records nothing, and leaves a posted entry changed in place — which the application never does.
+- **The books can stop balancing.** Ledgerik refuses to save a journal whose lines do not total zero, and nothing re-checks that total afterwards. A changed amount leaves the entry out of balance, and the trial balance stops agreeing at the foot — see [Financial statements](/ledgerik/manual/reports/financial-statements/).
 
 Correct a figure in the application instead: void the entry and post the correction — see [Journal Entries](/ledgerik/manual/journal-entries/). If you mean to inspect a file anyway, close Ledgerik first, because a database takes one writer at a time, and take a backup — see [Company Data](/ledgerik/manual/company-data/).
