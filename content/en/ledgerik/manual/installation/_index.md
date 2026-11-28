@@ -59,7 +59,7 @@ The snap updates itself. The AppImage does not. Come back to the [Ledgerik page]
 
 The application holds the program. Nothing else.
 
-Your books live in `.acw` company files. You create them, and you choose where to keep them. See [Company Files](/ledgerik/manual/company-files/). Installing, upgrading or removing Ledgerik never touches them.
+Your books live in `.acw` company files. You create them, and you choose where to keep them. See [Company Files](/ledgerik/manual/company-files/). Installing, upgrading or removing the application never touches them. Opening a file with a newer build can, as [Upgrading](#upgrading) explains.
 
 Preferences belong to the installation, not to a company file. The date pattern, the language and the dashboard sections you have hidden are kept separately. **File ▸ App Settings** is where the first two are changed — see [Menu Bar & App Settings](/ledgerik/manual/menu-bar-and-app-settings/).
 
@@ -72,7 +72,9 @@ Install the newer version the way you installed the first one:
 - **Linux, AppImage** — download the newer file. Delete the old one.
 - **Linux, snap** — `sudo snap refresh ledgerik`, or wait for the snap to refresh itself.
 
-If you installed from a store, the store delivers the update. Your company files are untouched in every case. There is no migration step.
+If you installed from a store, the store delivers the update. Updating the application leaves your company files alone.
+
+Opening a file that an older build wrote is a different act. Ledgerik upgrades the file as it opens it: it rewrites the schema, and it can change the way stored amounts are kept. The upgrade runs by itself, so you take no step. Back the file up before you open it with the newer version — see [Company Files](/ledgerik/manual/company-files/).
 
 ## Removing Ledgerik
 

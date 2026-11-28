@@ -50,7 +50,7 @@ The check reads the file and does not modify it. The file must pass four tests.
 
 Two things follow from the second test.
 
-- **Opening an older file changes it.** The upgrade rewrites the schema. Back the file up before you open it, if it came from elsewhere.
+- **Opening an older file changes it.** The upgrade rewrites the schema, and it can change the way stored amounts are kept. Back the file up before you open it, if it came from elsewhere.
 - **Do not open a company file with an older Ledgerik.** A newer file is refused, and downgrading the application does not help.
 
 The point of all this is not suspicion of your own files. It is that opening a company file runs its contents through the application. An unreadable or unexpected file should fail cleanly, not half-way.
