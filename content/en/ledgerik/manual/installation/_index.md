@@ -74,7 +74,7 @@ Install the newer version the way you installed the first one:
 
 If you installed from a store, the store delivers the update. Updating the application leaves your company files alone.
 
-Opening a file that an older build wrote is a different act. Ledgerik upgrades the file as it opens it: it rewrites the schema, and it can change the way stored amounts are kept. The upgrade runs by itself, so you take no step. Back the file up before you open it with the newer version — see [Company Files](/ledgerik/manual/company-files/).
+Opening a file that an older build wrote is a different act. If the new app version includes a database schema change, Ledgerik upgrades the file as it opens it: it rewrites the schema, and it can change the way stored amounts are kept. The upgrade runs by itself, so you take no step. Back the file up before you open it with the newer version — see [Company Files](/ledgerik/manual/company-files/).
 
 ## Removing Ledgerik
 
