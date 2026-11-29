@@ -40,13 +40,12 @@ Below the lines Ledgerik shows the running totals: subtotal, tax, discount and t
 
 ## Statuses
 
-An invoice carries one of six statuses.
+An invoice shows one of five statuses.
 
 - **Draft** — being written. It can be edited.
 - **Sent** — issued to the client.
-- **Viewed** — the client has opened it.
 - **Paid** — settled by one or more payments.
-- **Overdue** — the due date has passed and the invoice is not settled.
+- **Overdue** — shown for a **Sent** invoice once its due date is before the [App Date](/ledgerik/manual/menu-bar-and-app-settings/#date), in the invoice list and in the client portal. An invoice due today is still **Sent**, and a paid or voided one never shows **Overdue**.
 - **Voided** — cancelled. The invoice stays in the list and keeps its number.
 
 Only a draft can be edited. Once it is sent, the editor says so: *"This invoice is Sent and cannot be edited. Void it and create a new invoice to make changes."*

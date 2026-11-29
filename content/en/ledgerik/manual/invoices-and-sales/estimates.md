@@ -32,7 +32,7 @@ An estimate is a quote. It runs through its own list, and it can be turned into 
 
 ## Converting to an Invoice
 
-**Convert** turns the accepted estimate into an invoice, carrying over the client, the currency, the lines and the discount. Ledgerik reports *"Estimate #12 converted to invoice."* and the estimate's status becomes **Invoiced**.
+**Convert** turns the accepted estimate into an invoice, carrying over the client, the currency, its rate to base, the lines and the discount. Ledgerik reports *"Estimate #12 converted to invoice."* and the estimate's status becomes **Invoiced**.
 
 From that point the invoice is the document that matters. It is created as a draft, so it is edited, finalized, emailed and voided like any other — see [Invoicing](/ledgerik/manual/invoices-and-sales/).
 
