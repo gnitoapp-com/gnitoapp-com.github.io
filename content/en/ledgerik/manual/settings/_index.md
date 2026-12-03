@@ -40,7 +40,7 @@ A sales tax code does three jobs:
 - **it records the rate on the posting.** The rate travels with the line into the journal, which is what the tax return reports on.
 - **it groups the [Tax Return](/ledgerik/manual/reports/other-reports/)** by rate — one row per rate used, not one row per classification code.
 
-Editing a rate carries a warning in the form itself: the new rate applies only to future transactions. That is exact — postings keep the rate they were made with, and only new lines use the new one. Deleting a code that postings still reference is refused for the same reason a used currency cannot be deleted.
+Editing a rate carries a warning in the form itself: the new rate applies only to future transactions. Postings keep the rate they were made with; only new lines use the new one. Deleting a code that postings still reference is refused for the same reason a used currency cannot be deleted.
 
 ## Email Settings
 

@@ -4,8 +4,6 @@ summary: Cash flow, AR aging, the tax return and 1099-NEC.
 layout: manual
 ---
 
-These four are described in the order they appear in the Reporting group.
-
 ## Cash Flow
 
 **Reporting ▸ Cash Flow** shows money actually moving, month by month.
@@ -38,7 +36,7 @@ It summarizes:
 
 Then a table by **rate**, with **Gross Sales**, **Tax on Sales**, **Purchases** and **Tax on Purchases** for each rate. A rate that has never been used does not appear.
 
-This report is not tax advice: it mirrors what was coded. If a rate was applied to the wrong line, the report repeats that mistake faithfully. It exports to PDF and CSV.
+This report is not tax advice: it mirrors what was coded. It exports to PDF and CSV.
 
 ## Form 1099-NEC
 

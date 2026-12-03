@@ -29,7 +29,7 @@ Open one and the window stops at a gate that names it as part of Ledgerik Pro, w
 2. Paste the key into **License Key** and press **Activate**. Ledgerik reports that Pro is active.
 3. Once activated, the dialog shows **Status**, **Issued** and **Last Validated**.
 
-**Save the key.** The dialog says so, and it is not exaggeration: you need it when you reinstall or install the app on another computer you own. The key is not stored anywhere you can retrieve it from.
+**Save the key.** You need it when you reinstall or install the app on another computer you own. The key is not stored anywhere you can retrieve it from.
 
 **Deactivate License** returns this installation to Basic. The data stays.
 

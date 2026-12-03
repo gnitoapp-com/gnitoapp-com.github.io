@@ -25,7 +25,7 @@ Those three statements are free on Ledgerik Basic. The other five reports, and t
 
 They read the **posted journals**, and nothing else. A report is a view of the ledger, not of the documents you have written.
 
-That has one consequence worth remembering: **a draft invoice is in no report.** It appears once it is finalized and its journal entry is posted, and it disappears when the invoice is voided. The same is true of an expense you have not saved.
+**A draft invoice is in no report.** It appears once it is finalized and its journal entry is posted, and it disappears when the invoice is voided. The same is true of an expense you have not saved.
 
 ## Controls They Share
 

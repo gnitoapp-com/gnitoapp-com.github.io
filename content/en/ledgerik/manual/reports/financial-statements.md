@@ -49,4 +49,4 @@ Each block has its own total, and the subtotals follow from them: gross profit i
 
 ## Exports
 
-Each of the three exports to PDF, from the report window, once its data has loaded. Nothing else about the report changes with the export: the same period, the same figures.
+Each of the three exports to PDF, from the report window, once its data has loaded.

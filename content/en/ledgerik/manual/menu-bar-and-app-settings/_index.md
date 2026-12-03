@@ -9,8 +9,6 @@ Three menus run across the top of the Ledgerik window: **File**, **Windows** and
 
 **App Settings** is the fourth item of the File menu. It opens the preferences.
 
-Everything here is described in the order it appears.
-
 ## File
 
 - **New** — asks for a name and a folder, then creates a company file. [Company Files](/ledgerik/manual/company-files/) has the procedure.
@@ -49,7 +47,7 @@ Every change is saved as soon as you make it. It takes effect immediately. It be
 
 ### Date
 
-- **App Date** — the date Ledgerik works from. It can differ from the system date. Choose it deliberately. The home screen shows it, and new records take their default dates from it.
+- **App Date** — the date Ledgerik works from. It can differ from the system date. The home screen shows it, and new records take their default dates from it.
 - **Date Format** — the format used for entering and displaying dates throughout the application.
 
 ### Appearance

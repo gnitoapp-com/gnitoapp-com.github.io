@@ -17,7 +17,7 @@ The year is set in **Company Setup ▸ Financial Year**: the **Current Fiscal Ye
 - a **later** last month gives a **longer** year — the months it gained, plus the twelve that follow;
 - an **earlier** last month gives a **shorter** year — just the months between the old end and the new one.
 
-The longest year Ledgerik will build is **23 months** — one that ended in **January** and now ends in **December**: the eleven months the end moved over, plus the twelve that follow. There is no cap below that, and no gap above it.
+The longest year Ledgerik will build is **23 months** — one that ended in **January** and now ends in **December**: the eleven months the end moved over, plus the twelve that follow.
 
 ## What Closing Does
 
@@ -57,7 +57,7 @@ A year that already carries a closing journal is not closed twice — the second
 - **The year is locked.** Any posting, void or opening-balance save dated inside it is refused, naming the closed fiscal period as the reason. It covers every posting path, hand-written journals included.
 - **Opening balances lock too.** The window reports **Opening Balances Locked** from then on — see [Opening balances](/ledgerik/manual/chart-of-accounts/opening-balances/).
 - **Older audit entries are pruned.** Entries dated before the first day of the year you just closed are deleted, so the log keeps the closed year onwards — see [Audit Log](/ledgerik/manual/reports/audit-log/).
-- **Nothing reopens it.** There is no unlock and no reopen. A correction after closing is an entry in the new year.
+- **Nothing reopens it.** A correction after closing is an entry in the new year.
 
 ## Before You Close
 

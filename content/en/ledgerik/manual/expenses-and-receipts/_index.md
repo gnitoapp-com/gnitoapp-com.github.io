@@ -7,8 +7,6 @@ menu: {manual: {weight: 70}}
 
 Three menu entries record money going out: **Expenses ▸ Expenses**, **Expenses ▸ Mileage Log**, and **Receipts ▸ Receipt Gallery**. A fourth, **Receipts ▸ Receipt Storage**, looks after the files those receipts are made of.
 
-This page covers recording an expense. The others have their own pages, linked below.
-
 ## Recording an Expense
 
 In the **Expenses** window, **New Expense** opens the form.

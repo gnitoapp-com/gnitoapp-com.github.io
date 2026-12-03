@@ -41,8 +41,6 @@ Choosing a result opens that record, not its list:
 - an **invoice** opens the invoice editor with that invoice loaded;
 - a **journal** opens in the read-only journal view.
 
-That is the point of the window: it is the shortest route from remembering a name to editing the record behind it.
-
 ## Pro or Basic
 
 The window itself is part of **Ledgerik Basic**, so you can always open it. What it looks through depends on the plan:

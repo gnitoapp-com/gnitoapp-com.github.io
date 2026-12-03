@@ -16,7 +16,7 @@ Type each account's starting amount and save. Ledgerik records the result as one
 
 A running total in the base currency sits under the list and shows how far you are from balanced.
 
-**Save stays disabled until that total is exactly zero.** Nothing partial can be saved — an opening balance book that does not balance cannot be posted, which is the whole point of entering it this way.
+**Save stays disabled until that total is exactly zero.** Nothing partial can be saved: a book that does not balance cannot be posted.
 
 If the figure will not come out to zero, something is missing from a pair. A bank account without the equity or loan that funded it, or an asset without its depreciation so far, are the usual causes.
 

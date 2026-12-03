@@ -7,7 +7,7 @@ menu: {manual: {weight: 10}}
 
 Ledgerik keeps each company's books in its own company file on your computer.
 
-This section takes you from a first launch to a company ready for its first entry. Start with [Installation](/ledgerik/manual/installation/) if Ledgerik is not on your machine yet.
+Start with [Installation](/ledgerik/manual/installation/) if Ledgerik is not on your machine yet.
 
 This manual is the application's help. Ledgerik opens it from **Help ▸ User Help**.
 
@@ -42,7 +42,7 @@ Open **Company Settings ▸ Company Setup**. The tabs are meant to be taken in o
 
 **Fiscal Year** — enter the **Current Fiscal Year** as four digits. Choose the **Last Month of Fiscal Year**. These decide the periods that reports and year end work with. You can change them when you start a new fiscal year.
 
-**Base Currency** — search for a currency and select it. Choose deliberately. The base currency of a company cannot be changed once it is set. Saving this tab also fills the new company file with its starting chart of accounts.
+**Base Currency** — search for a currency and select it. The base currency of a company cannot be changed once it is set. Saving this tab also fills the new company file with its starting chart of accounts.
 
 **Accounts** — maps eight core references to real accounts: Retained Earnings, Historical Balancing, Exchange Gain/Loss, Sales Tax Collected, Sales Tax Paid, Accounts Receivable, Suspense and Transfer Clearing. For a new company, accept the defaults.
 

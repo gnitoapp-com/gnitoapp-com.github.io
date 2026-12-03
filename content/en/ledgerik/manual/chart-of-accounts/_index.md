@@ -50,7 +50,7 @@ A folder needs only its name and its sequence number.
 
 Open an account from the list to edit it. The same fields are there, including the **Disabled** switch. An existing account's **Currency** is shown but cannot be changed, which is why it is chosen at creation.
 
-Change the name or the sequence number freely. Changing the class or the type moves the account in the reports, so do it deliberately.
+Change the name or the sequence number freely. Changing the class or the type moves the account in the reports.
 
 **An account can only be disabled while its balance is zero.** If the account carries a balance, the switch stays greyed out. Move the balance off the account first — a journal entry moves it, it is never deleted. A disabled account can always be enabled again.
 
@@ -75,8 +75,6 @@ A disabled account accepts no new transactions. Its history stays: the journals 
 Two reports leave it out. The **Balance Sheet** and the **Income Statement** list only enabled accounts, so a disabled account disappears from both.
 
 That is why disabling requires a zero balance: a balance left behind would vanish from those two statements while still sitting in the journal. Move the balance first, then disable the account.
-
-An account created by mistake is disabled the same way.
 
 ## Opening Balances
 

@@ -5,7 +5,7 @@ layout: manual
 menu: {manual: {weight: 80}}
 ---
 
-Banking records what happened at the bank. It does **not** post anything to the ledger until you reconcile — that is the single most important thing to know about this group.
+Banking records what happened at the bank. It does **not** post anything to the ledger until you reconcile.
 
 Two entries are here: **Banking ▸ Bank Accounts** and **Banking ▸ Categorization Rules**.
 
@@ -36,8 +36,8 @@ Reconciliation is where banking becomes bookkeeping. It takes the transactions y
 
 The window asks for a **Statement Balance**, then **Complete Reconciliation**. It shows its own reminder as you work, to compare the statement balance with the account balance before reconciling. Three things then happen.
 
-1. **The balance must match.** Ledgerik compares the statement balance with the opening balance plus every transaction in the account. If they differ, it refuses and reports both figures. A reconciliation is a proof, not a formality.
-2. **Each unposted transaction is journaled.** The bank's linked GL account is debited or credited for the amount, and the other side goes to the account the transaction was **categorized** to. An uncategorized transaction goes to **Suspense**, which is exactly the account that exists to hold things you have not sorted out yet.
+1. **The balance must match.** Ledgerik compares the statement balance with the opening balance plus every transaction in the account. If they differ, it refuses and reports both figures.
+2. **Each unposted transaction is journaled.** The bank's linked GL account is debited or credited for the amount, and the other side goes to the account the transaction was **categorized** to. An uncategorized transaction goes to **Suspense**.
 3. **The reconciliation completes**, and the transactions carry their journals from then on.
 
 Posting happens once per transaction. A transaction that already has a journal is not posted again, so a second reconciliation cannot double the books.

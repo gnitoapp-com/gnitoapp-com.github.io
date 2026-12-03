@@ -72,8 +72,6 @@ The client's email address is the one on their [contact](/ledgerik/manual/contac
 
 ## The Other Entries in the Group
 
-Each of these has its own page.
-
 - **Estimates** — [Estimates](/ledgerik/manual/invoices-and-sales/estimates/): quoted work, convertible to an invoice.
 - **Record Payment** and **Credit Notes** — [Payments and credit notes](/ledgerik/manual/invoices-and-sales/payments-and-credit-notes/): money received, and money taken off.
 - **Recurring Invoices** — [Recurring invoices](/ledgerik/manual/invoices-and-sales/recurring-invoices/): a series that issues invoices on a schedule.
@@ -82,7 +80,7 @@ Each of these has its own page.
 
 ## Pro or Basic
 
-Every entry in the Invoicing group is Ledgerik **Pro**. The general ledger, the chart of accounts, journals, the three financial statements and backups are free; invoicing is not — see [Licensing](/ledgerik/manual/licensing/).
+Every entry in the Invoicing group is Ledgerik **Pro** — see [Licensing](/ledgerik/manual/licensing/).
 
 ## What Invoices Affect
 

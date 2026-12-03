@@ -7,7 +7,7 @@ menu: {manual: {weight: 45}}
 
 A company keeps its books in one currency: the base currency. Every report total is in it.
 
-Transactions may be recorded in other currencies. Each one carries a rate to the base currency. This section explains what Ledgerik does with that rate.
+Transactions may be recorded in other currencies. Each one carries a rate to the base currency.
 
 ## The Base Currency
 
@@ -28,7 +28,7 @@ Each row carries the currency code, its name, a sample amount, and the rate to b
 
 Under the rate, Ledgerik shows what the number means: `1 EUR = 1.09 CAD`.
 
-**Change Currency** edits the rate. The new rate never affects an existing transaction, which is worth understanding.
+**Change Currency** edits the rate. The new rate never affects an existing transaction.
 
 Every posting stores two amounts: the amount in its own currency, and the amount in the base currency. An invoice keeps the rate it was written at. Changing a currency's rate therefore changes only the postings made after the change. Nothing is revalued, and no past figure moves.
 
