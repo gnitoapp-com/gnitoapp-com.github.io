@@ -32,9 +32,9 @@ A receipt whose file has gone shows a placeholder instead of a preview, and open
 
 ## Deleting a Receipt
 
-Deleting a receipt asks first, naming the file. The attachment goes; the expense stays, with its amounts and its journal entry untouched.
+Deleting a receipt asks first, naming the file. The attachment leaves; the expense stays, with its amounts and its journal entry untouched.
 
-That is the difference between deleting a receipt and deleting an expense: the receipt is evidence, the expense is the bookkeeping. Only the second one touches the books.
+The reverse is not symmetrical: deleting an expense deletes its receipts with it, rows and files. That is the difference between the two — the receipt is evidence, the expense is the bookkeeping, and only the second one touches the books.
 
 ## Pruning Old Receipts
 
