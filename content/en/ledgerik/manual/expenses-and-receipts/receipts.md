@@ -8,7 +8,7 @@ A receipt is a file attached to an expense: a photo of a paper slip, a scan, or 
 
 ## Attaching a Receipt
 
-Open an expense and choose **Attach…**. Pick the file and Ledgerik confirms with *"Receipt attached."*
+Open an expense and choose **Attach…**. Pick the file, and Ledgerik confirms the receipt was attached.
 
 From then on the expense carries the receipt. An expense can be saved without one, and it can hold several.
 
@@ -26,9 +26,9 @@ The automatic snapshots taken while you work are different: they hold the compan
 
 ## The Gallery
 
-**Receipts ▸ Receipt Gallery** lists every receipt across every expense, with the merchant and the date, and the gallery says so at the top: *"All receipts stored with your expenses. Missing files show a placeholder."*
+**Receipts ▸ Receipt Gallery** lists every receipt across every expense, with the merchant and the date. Its header states the rule: receipts live with the expenses, and a missing file shows a placeholder.
 
-A receipt whose file has gone shows a placeholder instead of a preview, and opening it reports *"The receipt file is missing."* The expense itself is unaffected.
+A receipt whose file has gone shows a placeholder instead of a preview, and opening it reports the file as missing. The expense itself is unaffected.
 
 ## Deleting a Receipt
 
@@ -40,19 +40,19 @@ That is the difference between deleting a receipt and deleting an expense: the r
 
 Receipts are the only part of a company that grows without limit: the ledger is rows, the receipts are images and PDFs. **Receipts ▸ Receipt Storage** is where you thin them.
 
-The window opens with what the folder holds — *"1 file, 12 MB"* — and asks for **Remove receipts before**. A date there selects every receipt whose **expense** is dated before it, and the window previews the result before anything happens: *"412 receipts, 380 MB, dated before 2020-01-01"*.
+The window opens with what the folder holds — the number of files and their total size — and asks for **Remove receipts before**. A date there selects every receipt whose **expense** is dated before it, and the window previews the count, the size and the cutoff before anything happens.
 
-**Remove the receipt records as well** is off by default, and the hint says what that means: *"Off: each receipt stays in the gallery and shows a placeholder where its file was."* Turn it on and the rows go too. Either way **Remove Receipts** changes no expense, no amount and no journal entry.
+**Remove the receipt records as well** is off by default, and the hint says what that means: off, each receipt stays in the gallery and shows a placeholder where its file was. Turn it on and the rows go too. Either way **Remove Receipts** changes no expense, no amount and no journal entry.
 
 Three things guard the cutoff:
 
 - **A backup of the company file is taken first**, and the confirmation says the awkward part out loud: the files are not in the company file, so that backup does not carry them. Only an encrypted export does.
-- **An open fiscal year is refused.** A receipt is evidence for a deduction, so the cutoff has to sit behind a closed period: *"The cutoff falls inside the open fiscal year … Close it, or choose an earlier date."*
+- **An open fiscal year is refused.** A receipt is evidence for a deduction, so the cutoff has to sit behind a closed period: a cutoff inside the open year is refused, and the window says to close the year or choose an earlier date.
 - **A cutoff inside the last six years asks you to type the date** before it proceeds, because that is where the evidence still matters.
 
 Shared files are safe: two receipts with identical contents point at one file, and it is kept while either receipt remains.
 
-The result reports what happened — *"412 files removed, 380 MB freed."* — and whether the receipts were kept with placeholders or removed with their rows. A date with nothing before it says *"No receipt is dated before …"*. The prune is recorded in the [Audit Log](/ledgerik/manual/reports/audit-log/).
+The result reports what happened — the number of files removed and the space freed — and whether the receipts were kept with placeholders or removed with their rows. A date with nothing before it says no receipt is dated before it. The prune is recorded in the [Audit Log](/ledgerik/manual/reports/audit-log/).
 
 Both windows in the Receipts group are Ledgerik **Pro** — the Gallery and Storage alike — see [Licensing](/ledgerik/manual/licensing/).
 

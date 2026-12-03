@@ -17,7 +17,7 @@ Ledgerik snapshots the company file by itself, at three moments:
 
 Each snapshot is a full copy of the company file, written with SQLite's own consistent-copy operation, so a snapshot is never half-written. They live in the application's support folder, one folder per machine, not beside the company file.
 
-The window says so itself: *"Automatic snapshots run when a company file opens, every 15 minutes while it is open, and when it closes. Retention keeps 7 daily + 4 weekly snapshots."*
+The window says so itself.
 
 ## How Many Are Kept
 
@@ -31,12 +31,12 @@ Older snapshots are removed as new ones arrive. A day of heavy work therefore le
 
 ## Taking One by Hand and Restoring
 
-**Backup Now** takes a snapshot immediately. A backup cannot be taken with no company file open — the window says **"Open a company file before creating a backup."**
+**Backup Now** takes a snapshot immediately. A backup cannot be taken with no company file open, and the window says so.
 
 Restoring offers two different operations, and they are not interchangeable:
 
-- **Replace the open company file** — takes a safety snapshot of what is open now, closes it, copies the snapshot over it, and reopens. Ledgerik reports *"Company file restored from backup."* The safety snapshot is why a restore that goes wrong can still be undone.
-- **Restore as a new file** — writes the snapshot to a path you choose and opens it, leaving the current company alone. Ledgerik reports *"Restored file opened."*
+- **Replace the open company file** — takes a safety snapshot of what is open now, closes it, copies the snapshot over it, and reopens. Ledgerik reports that the company file was restored from a backup. The safety snapshot is why a restore that goes wrong can still be undone.
+- **Restore as a new file** — writes the snapshot to a path you choose and opens it, leaving the current company alone. Ledgerik reports that the restored file was opened.
 
 Before either, the snapshot is validated exactly like a company file opened from disk. It must be readable SQLite, at a schema version this build understands, with its tables present and nothing but tables and indexes inside — see [Company Files](/ledgerik/manual/company-files/).
 
@@ -48,10 +48,10 @@ Before either, the snapshot is validated exactly like a company file opened from
 
 Two things about that passphrase:
 
-- **It cannot be recovered.** The window says it in as many words, on export and on import. Lose it and the file is unreadable, by anyone.
+- **It cannot be recovered.** The window says so on export and on import. Lose it and the file is unreadable, by anyone.
 - **It must be at least 12 characters**, and the two entries must match.
 
-This is the copy to move a company to another machine, or to another operating system. The container is a plain byte format with no platform in it, and the database inside is portable SQLite. **Import Encrypted** restores it, writing the receipts back into the company's receipts folder, and reports *"Company file restored with attachments."*
+This is the copy to move a company to another machine, or to another operating system. The container is a plain byte format with no platform in it, and the database inside is portable SQLite. **Import Encrypted** restores it, writing the receipts back into the company's receipts folder, and reports that the company file was restored with its attachments.
 
 Snapshots are not portable in the same sense: they hold the company file only, no receipts.
 

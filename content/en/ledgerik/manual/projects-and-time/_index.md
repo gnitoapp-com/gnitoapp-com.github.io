@@ -31,13 +31,13 @@ An active project offers **Complete** and **Hold**. Both change the status and n
 
 ## The Projects List
 
-Each row shows the project's name, its client, and its budget with the figure spelled out — for example *"Budget 40 hours"* or *"Budget 2,500.00 CAD"*.
+Each row shows the project's name, its client, and its budget with the figure spelled out — so an hours budget reads as hours, and a money budget in the base currency.
 
 For a project budgeted in hours, the row also shows the hours logged against the hours allowed.
 
 ## Deleting a Project
 
-**Delete** asks first, naming the project, and the warning is exact: *"The project is removed from the list. Time entries and expenses recorded against it stay in the books but are no longer grouped under it. This cannot be undone."*
+**Delete** asks first, naming the project. The removal cannot be undone: the project leaves the list, while the time entries and expenses recorded against it stay in the books, no longer grouped under it.
 
 Nothing is posted or voided by deleting a project. Only the grouping is lost.
 

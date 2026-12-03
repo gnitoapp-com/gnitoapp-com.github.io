@@ -15,7 +15,7 @@ Every other part of the application posts journal entries: an invoice, a payment
 
 **Type** — one of **General Journal**, **Money Transfer**, **Expense**, **Income**, **Investment**, **Redemption**, **Payment**, **Credit Note** and **Adjustment**. The type labels the entry in the list; it does not change how the lines post.
 
-**Effective Date** — the date the entry belongs to. Ledgerik refuses a date in a closed fiscal period: *"This date 2026-01-31 belongs to a closed fiscal period."* A date with no fiscal period at all is refused too: *"Fiscal period not found for the selected date."*
+**Effective Date** — the date the entry belongs to. Ledgerik refuses a date in a closed fiscal period. A date with no fiscal period at all is refused too, and the refusal names the reason.
 
 **Currency** and **Rate to {currency}** — for an entry in a currency other than the base one.
 
@@ -24,7 +24,7 @@ Every other part of the application posts journal entries: an invoice, a payment
 - **Account** — required, and only accounts that can take a posting are offered.
 - **Debit** and **Credit** — put the amount on one side of the line.
 - **Memo** — optional, and it travels with the line.
-- **Sales Tax** — optional. Where it applies, *"always enter the inclusive amount"*: type the gross figure and Ledgerik splits out the tax.
+- **Sales Tax** — optional. Where it applies, always enter the inclusive amount: type the gross figure and Ledgerik splits out the tax.
 
 **Total Balance** sits under the lines and must read zero. It is coloured green when it does, and **Save** stays disabled until it does.
 
@@ -44,14 +44,14 @@ A reversed entry links to its reversal, and the reversal links back, so the two 
 
 ## Voiding
 
-Corrections are made by voiding, never by editing. **Void** asks first: *"Are you sure you want to void this journal? This action will create a reversing entry and cannot be undone."*
+Corrections are made by voiding, never by editing. **Void** asks first, because it creates a reversing entry and cannot be undone.
 
-Then it asks for **Select Reversal Effective Date** — the date the reversing entry takes. Cancel that prompt and nothing happens: *"Action cancelled, the journal has not been voided."*
+Then it asks for **Select Reversal Effective Date** — the date the reversing entry takes. Cancel that prompt and nothing happens: the journal is not voided.
 
 Two rules follow from what a void is.
 
-- **An entry can be voided once.** A second attempt is refused: *"This journal is already voided."*
-- **A reversal cannot be voided.** Voiding it would quietly restore the entry you corrected, so Ledgerik refuses: *"A voiding entry cannot itself be voided."*
+- **An entry can be voided once.** A second attempt is refused.
+- **A reversal cannot be voided.** Voiding it would quietly restore the entry you corrected, so Ledgerik refuses it.
 
 When the void succeeds, both entries stay in the list with their badges, and the books show the correction.
 

@@ -28,13 +28,13 @@ Transactions arrive by import — from an OFX or QFX file, or pasted from a stat
 
 Once they are in, you categorize them by hand or with a rule — see [Categorization rules](/ledgerik/manual/banking/categorization-rules/).
 
-An empty account says **"No transactions yet. Import a CSV to get started."**
+An empty account says there are no transactions yet and points at the CSV import.
 
 ## Reconciliation
 
 Reconciliation is where banking becomes bookkeeping. It takes the transactions you have imported and posted and turns them into journal entries.
 
-The window asks for a **Statement Balance**, then **Complete Reconciliation**. It shows its own reminder as you work: *"Statement balance: … as of … — compare with the account balance before reconciling."* Three things then happen.
+The window asks for a **Statement Balance**, then **Complete Reconciliation**. It shows its own reminder as you work, to compare the statement balance with the account balance before reconciling. Three things then happen.
 
 1. **The balance must match.** Ledgerik compares the statement balance with the opening balance plus every transaction in the account. If they differ, it refuses and reports both figures. A reconciliation is a proof, not a formality.
 2. **Each unposted transaction is journaled.** The bank's linked GL account is debited or credited for the amount, and the other side goes to the account the transaction was **categorized** to. An uncategorized transaction goes to **Suspense**, which is exactly the account that exists to hold things you have not sorted out yet.
@@ -54,7 +54,7 @@ Money received against an invoice is recorded under **Invoicing ▸ Record Payme
 
 ## Moving Money Between Accounts
 
-**Transfer Between Accounts** sits in the bank accounts header. It asks for a **From Account**, a **To Account**, a date, an amount and an optional description, then reports *"Transfer recorded."* Both accounts need a linked GL account first.
+**Transfer Between Accounts** sits in the bank accounts header. It asks for a **From Account**, a **To Account**, a date, an amount and an optional description, then records the transfer. Both accounts need a linked GL account first.
 
 **The two accounts hold the same currency.** One journal is posted: the destination's account is debited, the source's credited. Both bank statements get their row — already reconciled, because the journal exists from the moment the transfer is recorded. Nothing is left to categorize.
 
@@ -66,7 +66,7 @@ Give a same-currency transfer a different **Amount Received** and Ledgerik refus
 2. in the destination currency — debit the destination bank, credit Transfer Clearing;
 3. in the base currency — whatever Transfer Clearing is left holding, the difference between the two sides, posted to **Exchange Gain/Loss** so that clearing ends at exactly zero.
 
-The third journal is the realized exchange difference, described as *"Exchange difference, transfer from … to …"*.
+The third journal is the realized exchange difference, its description naming the two accounts the transfer moved between.
 
 Transfer Clearing must be an account in the company's base currency. If the reference points at any other account, Ledgerik refuses and says which currency it needs — see [Company account references](/ledgerik/manual/chart-of-accounts/company-account-references/).
 

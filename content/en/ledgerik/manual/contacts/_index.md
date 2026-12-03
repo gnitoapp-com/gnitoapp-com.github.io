@@ -58,7 +58,7 @@ Three things are worth knowing before you use it.
 
 ## The 1099 Contractor Flag
 
-**1099 Contractor (paid for services)** is a switch on the contact form, with the note *"Flags vendor contacts for 1099-NEC reporting."*
+**1099 Contractor (paid for services)** is a switch on the contact form that flags a vendor contact for 1099-NEC reporting.
 
 Turn it on for a vendor you paid for services and whose payments belong on a 1099-NEC. Only vendor contacts appear in that report, so the flag on a customer changes nothing. The report itself is described in [Reporting](/ledgerik/manual/reports/).
 

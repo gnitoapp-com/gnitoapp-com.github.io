@@ -16,7 +16,7 @@ Type each account's starting amount and save. Ledgerik records the result as one
 
 A running total in the base currency sits under the list and shows how far you are from balanced.
 
-**Save stays disabled until that total is exactly zero.** There is no "save what you have" — an opening balance book that does not balance cannot be posted, which is the whole point of entering it this way.
+**Save stays disabled until that total is exactly zero.** Nothing partial can be saved — an opening balance book that does not balance cannot be posted, which is the whole point of entering it this way.
 
 If the figure will not come out to zero, something is missing from a pair. A bank account without the equity or loan that funded it, or an asset without its depreciation so far, are the usual causes.
 
@@ -26,9 +26,9 @@ Saving again does not quietly overwrite the first attempt. Ledgerik voids the pr
 
 ## Once a Year Is Closed, It Locks
 
-After a year-end closing journal exists, the window shows **Opening Balances Locked** and explains why: *"Opening balances cannot be entered or modified because a year-end closing journal already exists."*
+After a year-end closing journal exists, the window shows **Opening Balances Locked** and says why: a closing journal for that year already exists.
 
-From then on, corrections go through ordinary journals — Ledgerik says so itself: *"Please use general journals to make any required changes to account totals."* See [Journal Entries](/ledgerik/manual/journal-entries/).
+From then on, corrections go through ordinary journals, which the window itself points at. See [Journal Entries](/ledgerik/manual/journal-entries/).
 
 That is deliberate. Once a closing entry has carried balances forward, the starting point of the books is history, and history is corrected by adjustment, not by rewriting.
 

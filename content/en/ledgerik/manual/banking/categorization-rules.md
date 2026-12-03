@@ -20,7 +20,7 @@ Rules only decide the **second line** of a bank transaction's journal — the ba
 - **Amount from** and **Amount to** — the range, when the rule matches an amount. Either end may be left open.
 - **Category account** — required. Where matching transactions land.
 
-Saving reports *"Rule created for …"*.
+Saving reports the rule that was created, named after what it matches.
 
 ## Order Matters
 
@@ -30,7 +30,7 @@ Put the specific rules above the general ones. A rule that matches everything wi
 
 ## Applying Rules
 
-**Apply Rules** runs the rules over the transactions already in the account and reports how many it changed: *"7 transaction(s) categorized."*
+**Apply Rules** runs the rules over the transactions already in the account and reports how many transactions it changed.
 
 Transactions that were already posted are left alone — a rule never rewrites a ledger that has already been posted.
 
@@ -38,7 +38,7 @@ Testing a rule costs nothing: an unposted transaction can be re-categorized as o
 
 ## Learning a Rule From One Transaction
 
-Categorize a single transaction by hand, and if it had no category before, Ledgerik offers to remember the correction. Accept and it creates a rule matching that transaction's description, then confirms: *"Rule created for …"*.
+Categorize a single transaction by hand, and if it had no category before, Ledgerik offers to remember the correction. Accept and it creates a rule matching that transaction's description, then confirms the new rule.
 
 That is the quickest way to build a rule set: do a few by hand, and let the rules take over the repetitions.
 

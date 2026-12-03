@@ -34,10 +34,10 @@ If you cancel the picker, nothing changes.
 
 If the file cannot be opened, Ledgerik says why in one sentence.
 
-- **Company file does not exist** — the path is no longer valid. The file was probably moved or deleted.
-- **The file … is not a valid company file** — the file exists, but it cannot be trusted as a Ledgerik company file. The next section explains the checks.
+- **The file is gone** — the path is no longer valid. The file was probably moved or deleted.
+- **The file cannot be trusted** — it exists, but it fails the checks below, so it is refused. The next section explains them.
 
-## What "not a valid company file" Means
+## What a Refused File Means
 
 A company file can arrive from a colleague. It can come from a backup, a synced folder or anywhere else. So Ledgerik checks it before the rest of the application sees it.
 
@@ -84,7 +84,7 @@ If you need the same company in two places, decide which copy is authoritative. 
 
 Do not change a company file with an SQLite browser, a script or any other tool. Four things go wrong.
 
-- **The file can stop opening.** A file that carries anything but tables and indexes is refused: *"The file … is not a valid company file and cannot be opened."* One trigger or view added by a tool is enough, even when the data itself is right.
+- **The file can stop opening.** A file that carries anything but tables and indexes is not a valid company file and is refused. One trigger or view added by a tool is enough, even when the data itself is right.
 - **Amounts are stored as whole numbers.** Each money value is held as an integer of 10⁻⁸ units, so writing `12.34` into an amount column stores a different figure, and the application then reports that figure without complaint.
 - **The edit leaves no trace.** Ledgerik writes its audit entries as you work through the app. An edit from outside records nothing, and leaves a posted entry changed in place — which the application never does.
 - **The books can stop balancing.** Ledgerik refuses to save a journal whose lines do not total zero, and nothing re-checks that total afterwards. A changed amount leaves the entry out of balance, and the trial balance stops agreeing at the foot — see [Financial statements](/ledgerik/manual/reports/financial-statements/).

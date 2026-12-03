@@ -16,7 +16,7 @@ Three fields make up a reminder.
 
 Placeholders are available in the subject and the body, and the window lists them next to the fields, so the wording can name the invoice and its amount.
 
-**Save settings** stores them. Ledgerik confirms with *"Reminder settings saved."*
+**Save settings** stores them. Ledgerik confirms the settings were saved.
 
 **Nothing is sent automatically.** Ledgerik sends no reminder on its own, whatever the days-before setting says. Every reminder goes out because you pressed **Send** — the setting is a note of what the wording is intended for, and it is stored with the rest.
 
@@ -24,13 +24,13 @@ Placeholders are available in the subject and the body, and the window lists the
 
 Below the settings is the list of invoices that are not paid. Each row shows the invoice and when it is due, with a **Send** action.
 
-Sending mails that reminder immediately and reports it: *"Reminder email sent for invoice #12."*
+Sending mails that reminder immediately and reports it.
 
-If every invoice is paid, the list says so: **"All invoices are paid."**
+If every invoice is paid, the list says so.
 
 ## The Reminder Log
 
-**Reminder Log** lists the reminders that have been sent, newest first. An empty log reads *"No reminders sent yet."*
+**Reminder Log** lists the reminders that have been sent, newest first. An empty log says so.
 
 The log is a record of what went out, not a queue of what is pending.
 

@@ -12,7 +12,7 @@ These four are described in the order they appear in the Reporting group.
 
 It opens around today: this year, from two months back to five months ahead. Each row is a month with its **Actual In** and **Actual Out**, and the report leads with the **Opening Cash** amount and closes with the closing cash.
 
-**Projected In** is narrower than it looks, and the report says so itself: *"Projections are invoice inflows only."* Nothing else is projected — no expenses, no payroll, no tax.
+**Projected In** is narrower than it looks: it projects invoice inflows only. Nothing else is projected — no expenses, no payroll, no tax.
 
 The report exports to PDF.
 

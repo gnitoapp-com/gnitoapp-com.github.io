@@ -13,7 +13,7 @@ layout: manual
 - **File name** — required.
 - **Leave attachments behind** — off by default. On, the receipts stay in the live file's folder, so the copy is smaller and shows placeholders where they would be; the receipt rows themselves still travel, because an expense points at them.
 
-**Create Copy** writes it and reports where: *"The copy was written to …"*.
+**Create Copy** writes it and reports the path it was written to.
 
 ## What the copy keeps
 
@@ -25,7 +25,7 @@ layout: manual
 
 ## Why the copy still balances
 
-A span cut out of a longer history would otherwise start at zero on every account. Ledgerik avoids that in one step: it posts each account's closing balance for the day before the span into an **opening-balance journal**, described as *"Opening balances carried from the full history."*
+A span cut out of a longer history would otherwise start at zero on every account. Ledgerik avoids that in one step: it posts each account's closing balance for the day before the span into an **opening-balance journal** whose memo says it was carried from the full history.
 
 So the copy's trial balance and balance sheet agree with the live file's, for every date inside the span. Nothing has to be re-entered and nothing has to be reconciled by hand.
 
@@ -38,7 +38,7 @@ The window reports two comparisons before it finishes, live file against copy:
 - **Trial balance** for the span: live, and copy.
 - **Balance sheet** at the end of the span: live, and copy.
 
-Then either *"The copy agrees with the live file."* or the number of accounts where it differs. It also says how many receipts were copied, or how many were left behind.
+It then reports either that the copy agrees with the live file or the number of accounts where it differs. It also says how many receipts were copied, or how many were left behind.
 
 Take the difference report seriously: a copy that disagrees is not a copy to archive.
 

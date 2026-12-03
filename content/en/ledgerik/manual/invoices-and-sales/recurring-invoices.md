@@ -16,7 +16,7 @@ A recurring series produces invoices for you on a schedule. **Invoicing ▸ Recu
 - **Schedule** — `Every` a number, then the unit: **days**, **weeks**, **months**, **quarters** or **years**.
 - **First Run Date** — when the first invoice is due to be generated.
 
-When the series is created Ledgerik reports *"Recurring invoice series created."*
+When the series is created Ledgerik reports that the series was created.
 
 ## Statuses
 
@@ -31,7 +31,7 @@ Two actions generate on demand.
 - **Generate Now** — issues the next invoice immediately, whatever the schedule says.
 - **Generate Due** — issues every invoice whose scheduled date has arrived, which is what you want after a gap.
 
-Each run reports what it did: *"3 invoices generated, 3 finalized and posted."* If something failed, the same message adds the error below it, so a partly successful run is never silent.
+Each run reports how many invoices it generated, finalized and posted, and if something failed the same report adds the error below it, so a partly successful run is never silent.
 
 Generated invoices are ordinary invoices. They appear in **Invoices** with their own numbers, and can be edited, voided and emailed like any other — see [Invoicing](/ledgerik/manual/invoices-and-sales/).
 

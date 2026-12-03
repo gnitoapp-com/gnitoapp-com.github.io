@@ -42,9 +42,9 @@ A credit note reduces what a client owes, without changing the original invoice.
 - **Reason** — required.
 - **Amount** — required, and greater than zero.
 
-**Issue Credit Note** posts it. Ledgerik reports *"Credit note issued and posted to the general journal."* From then on it counts against the invoice and appears on the client's statement.
+**Issue Credit Note** posts it. Ledgerik reports that the credit note was issued and posted to the general journal. From then on it counts against the invoice and appears on the client's statement.
 
-Deleting a credit note asks for confirmation first, and the dialog is explicit about the consequence: *"Deleting #12 will void its journal entry in the general journal."* Deleting is therefore not a quiet edit — the books are corrected.
+Deleting a credit note asks for confirmation first, and the dialog is explicit about the consequence: deleting it voids its journal entry in the general journal. Deleting is therefore not a quiet edit — the books are corrected.
 
 ## Which of the Two to Use
 

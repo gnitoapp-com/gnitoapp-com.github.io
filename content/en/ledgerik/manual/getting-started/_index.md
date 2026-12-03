@@ -34,7 +34,7 @@ Only one company file is open at a time. Opening or creating another one closes 
 
 ## Complete Company Setup
 
-Until setup is finished, the home screen shows **The dashboard will be active after company setup has been completed.**
+Until setup is finished, the home screen says setup is incomplete and shows no dashboard.
 
 Open **Company Settings ▸ Company Setup**. The tabs are meant to be taken in order, and the last one unlocks only once the first three are saved.
 

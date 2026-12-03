@@ -12,17 +12,17 @@ Open the bank account you are importing into. The import offers two routes.
 
 **Import OFX/QFX…** opens a file picker, then a preview before anything is written: **OFX/QFX import preview**.
 
-The preview lists what was found — *"12 transactions found"* — and states the rule: *"Importing into the selected bank account. Duplicate transactions are skipped automatically."*
+The preview lists what was found, with the count, and states the rule: the import goes into the selected bank account, and duplicates are skipped automatically.
 
-Confirm, and Ledgerik reports what it did: *"12 imported, 0 skipped (duplicates)."*
+Confirm, and Ledgerik reports how many rows it imported and how many it skipped as duplicates.
 
 ## From a Pasted Statement
 
-If your bank gave you a spreadsheet rather than a file, copy the rows and paste them into the import box. The box says what it expects: **"Paste CSV data (date, description, amount):"** — three columns in that order, one transaction per line.
+If your bank gave you a spreadsheet rather than a file, copy the rows and paste them into the import box. The box asks for three columns in this order — date, description and amount — one transaction per line.
 
-The result is reported the same way, with one addition. A row Ledgerik could not read is not silently dropped: *"3 row(s) could not be read and were skipped."*
+The result is reported the same way, with one addition. A row Ledgerik could not read is not silently dropped: it is counted as skipped and reported.
 
-## What "duplicate" Means
+## What a Duplicate Is
 
 Ledgerik compares each incoming transaction with the ones already in that account. A transaction that matches an existing one is skipped rather than added twice.
 

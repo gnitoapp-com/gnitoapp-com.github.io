@@ -16,7 +16,7 @@ The **Statement** action appears in two places, and both reach the same window: 
 
 ## The Portal View
 
-Choose a client from **Select Client**. With none chosen the window says **"Select a client to view their account."**
+Choose a client from **Select Client**. With none chosen the window asks for one.
 
 The account is then shown in three figures — **Invoiced**, **Paid** and **Balance** — followed by three lists: **Invoices**, **Estimates** and **Payments**, each with its empty state.
 

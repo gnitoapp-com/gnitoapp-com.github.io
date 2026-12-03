@@ -28,11 +28,11 @@ Each row carries the currency code, its name, a sample amount, and the rate to b
 
 Under the rate, Ledgerik shows what the number means: `1 EUR = 1.09 CAD`.
 
-**Change Currency** edits the rate. The form says: *"The new rate will not affect existing transactions."* That is exact, and worth understanding.
+**Change Currency** edits the rate. The new rate never affects an existing transaction, which is worth understanding.
 
 Every posting stores two amounts: the amount in its own currency, and the amount in the base currency. An invoice keeps the rate it was written at. Changing a currency's rate therefore changes only the postings made after the change. Nothing is revalued, and no past figure moves.
 
-A currency cannot be deleted while an account uses it: *"The EUR currency cannot be deleted because it is used in accounts."*
+A currency cannot be deleted while an account uses it.
 
 ## Where the Rate Is Used
 

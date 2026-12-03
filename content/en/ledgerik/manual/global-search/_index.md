@@ -18,11 +18,11 @@ Four kinds of record:
 - **accounts**
 - **journals**
 
-The field's own hint says the same: *"Search contacts, invoices, accounts and journals"*.
+The field's own hint names the same four.
 
 A search returns at most **eight results per kind**, so a broad word stays readable rather than filling the window. Results are grouped under those four headings, in that order.
 
-Before you type anything it says **"Type to search your records."**; a term with nothing behind it says **"No matches."**
+Before you type anything it asks you to search, and a term with nothing behind it says there are no matches.
 
 ## Reading a Result
 

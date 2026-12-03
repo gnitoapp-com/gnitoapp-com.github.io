@@ -21,20 +21,20 @@ The longest year Ledgerik will build is **23 months** — one that ended in **Ja
 
 ## What Closing Does
 
-The window lists four consequences before you commit, in its own words:
+The window lists four consequences before you commit:
 
 - the current fiscal year is **closed and locked** for further entries;
 - all **income and expense account balances are zeroed out**;
 - the net income or loss is calculated and **transferred to Retained Earnings**;
 - a **new fiscal year is opened** automatically for the next period.
 
-Its note is the one to take seriously: *"Ensure all journal entries for the current year have been posted before proceeding."* Closing does not wait for anyone, and it takes the balances as it finds them.
+Its note is the one to take seriously: post every journal entry for the year first. Closing does not wait for anyone, and it takes the balances as it finds them.
 
-**Confirm and Close** asks once: *"Are you sure you want to close the current fiscal year? This process will generate year-end journals and cannot be reversed."* Then it reports *"The 2026 fiscal year has been closed."*
+**Confirm and Close** asks once, because it cannot be reversed: it generates the year-end journals and closes the year. It then names the year it closed.
 
 ## Choosing Where the New Year Ends
 
-The same window also carries **Last Month of the New Fiscal Year**, with the hint *"The new fiscal year ends in this month. Choose an earlier month to open a shorter year."*
+The same window also carries **Last Month of the New Fiscal Year**, which sets the month the new year ends in. Choosing an earlier month opens a shorter year.
 
 It starts at the company's current last month, so closing without touching it behaves exactly as before. Change it to end the new year earlier or later; the year you are closing is unaffected either way.
 
@@ -54,7 +54,7 @@ A year that already carries a closing journal is not closed twice — the second
 
 ## What Happens Afterwards
 
-- **The year is locked.** Any posting, void or opening-balance save dated inside it is refused: *"This date … belongs to a closed fiscal period."* It covers every posting path, hand-written journals included.
+- **The year is locked.** Any posting, void or opening-balance save dated inside it is refused, naming the closed fiscal period as the reason. It covers every posting path, hand-written journals included.
 - **Opening balances lock too.** The window reports **Opening Balances Locked** from then on — see [Opening balances](/ledgerik/manual/chart-of-accounts/opening-balances/).
 - **Older audit entries are pruned.** Entries dated before the first day of the year you just closed are deleted, so the log keeps the closed year onwards — see [Audit Log](/ledgerik/manual/reports/audit-log/).
 - **Nothing reopens it.** There is no unlock and no reopen. A correction after closing is an entry in the new year.

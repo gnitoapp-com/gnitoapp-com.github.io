@@ -31,7 +31,7 @@ That has one consequence worth remembering: **a draft invoice is in no report.**
 
 - **A date range or an as-of date.** The statements take From Date and To Date; the Balance Sheet takes an as-of date; the cash flow report works in months.
 - **An account filter**, where a report needs one — the Trial Balance has **Filter by Account** with a search box and an all-accounts option.
-- **Export to PDF.** Most reports have it, and it is offered only once the data has finished loading: *"Please wait for data to load before generating PDF."*
+- **Export to PDF.** Most reports have it, and it is offered only once the data has finished loading.
 - **Close**, which closes the window without changing anything.
 
 Two reports also export CSV: the tax return and the 1099-NEC.

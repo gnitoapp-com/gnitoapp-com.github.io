@@ -52,9 +52,9 @@ Open an account from the list to edit it. The same fields are there, including t
 
 Change the name or the sequence number freely. Changing the class or the type moves the account in the reports, so do it deliberately.
 
-**An account can only be disabled while its balance is zero.** If the account carries a balance, the switch stays greyed out, and the form says why: *"A disabled account must have a zero balance and cannot accept new transactions."* Move the balance off the account first — a journal entry moves it, it is never deleted. A disabled account can always be enabled again.
+**An account can only be disabled while its balance is zero.** If the account carries a balance, the switch stays greyed out. Move the balance off the account first — a journal entry moves it, it is never deleted. A disabled account can always be enabled again.
 
-**An account that Company Settings uses cannot be disabled either.** If one of its eight references points at this account, the switch greys out and the form names the reference: *"This account is used by Company Settings as {references} and cannot be disabled. Point that reference at another account first."*
+**An account that Company Settings uses cannot be disabled either.** If one of its eight references points at this account, the switch greys out, and the form names the reference that holds it.
 
 An account that is already disabled can still be edited and re-enabled, whatever points at it.
 

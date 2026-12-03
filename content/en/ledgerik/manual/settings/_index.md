@@ -40,7 +40,7 @@ A sales tax code does three jobs:
 - **it records the rate on the posting.** The rate travels with the line into the journal, which is what the tax return reports on.
 - **it groups the [Tax Return](/ledgerik/manual/reports/other-reports/)** by rate — one row per rate used, not one row per classification code.
 
-Editing a rate carries a warning in the form itself: *"The new rate will not affect existing transactions."* That is exact — postings keep the rate they were made with, and only new lines use the new one. Deleting a code that postings still reference is refused for the same reason a used currency cannot be deleted.
+Editing a rate carries a warning in the form itself: the new rate applies only to future transactions. That is exact — postings keep the rate they were made with, and only new lines use the new one. Deleting a code that postings still reference is refused for the same reason a used currency cannot be deleted.
 
 ## Email Settings
 
@@ -51,10 +51,10 @@ Three tabs.
 - **SMTP Host** and **Port**
 - **Use TLS**
 - **Username** — optional
-- **Password** — *"The password is stored in the OS keychain and never written to the company file."*
+- **Password** — stored in the OS keychain, never written to the company file.
 - **From Address**
 
-**Test Connection** sends nothing: it opens a connection and reports *"Connection successful."* or *"Connection failed. Check the settings."* **Save** stores the settings and confirms with *"Email settings saved."*
+**Test Connection** sends nothing: it opens a connection and reports whether it succeeded. **Save** stores the settings.
 
 **Templates** holds the wording for the three mails Ledgerik sends — an invoice, an estimate and a reminder — each with a subject and a body. Merge fields are listed beside the fields, so the wording can name the client and the document.
 

@@ -24,7 +24,7 @@ layout: manual
 
 **Entity** offers eighteen options — contacts, invoices, accounts, payments, expenses, settings, credit notes, journals, journal templates, transfer between accounts, reconcile, import, backup, projects, time entries, recurring invoices, reminders and categorization rules. **Estimates, mileage and fiscal years have no filter option yet**, so those entries appear only in the unfiltered list.
 
-**Action** covers every action written: created, updated, deleted, finalized, voided, reconciled, attached, disabled, re-enabled, imported and exported. Both filters have an all option; **Refresh** reloads the list, and an empty log says **"No audit entries."**
+**Action** covers every action written: created, updated, deleted, finalized, voided, reconciled, attached, disabled, re-enabled, imported and exported. Both filters have an all option; **Refresh** reloads the list, and an empty log says so.
 
 **The account is the operating-system account** — `USERNAME` on Windows, `USER` on macOS and Linux — because Ledgerik has no logins of its own; two people sharing a computer account look identical here.
 

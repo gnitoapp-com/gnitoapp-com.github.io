@@ -16,7 +16,7 @@ One timer runs at a time.
 
 **All Entries** shows everything recorded: the date, the description — or *No description* when it was left empty — and the hours.
 
-**Unbilled** shows only the billable entries that have not been invoiced yet. If there is nothing to show it says so, and an empty tracker reads **"No time entries yet."**
+**Unbilled** shows only the billable entries that have not been invoiced yet. If there is nothing to show, it says so.
 
 ## Turning Hours Into an Invoice
 
