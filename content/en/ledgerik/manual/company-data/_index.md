@@ -17,8 +17,6 @@ Ledgerik snapshots the company file by itself, at three moments:
 
 Each snapshot is a full copy of the company file, written with SQLite's own consistent-copy operation, so a snapshot is never half-written. They live in the application's support folder, one folder per machine, not beside the company file.
 
-The window says so itself.
-
 ## How Many Are Kept
 
 Retention is by age, not by count:
