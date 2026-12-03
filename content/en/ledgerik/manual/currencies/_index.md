@@ -44,21 +44,8 @@ Only some accounts may hold a foreign currency: those in the **Asset**, **Liabil
 
 ## How a Foreign-Currency Posting Is Valued
 
-A foreign-currency posting is not converted at the day's rate alone. When a movement reduces an account that holds that currency, Ledgerik values the reduction at the account's own **book average**: the base balance divided by the native balance.
+A foreign-currency posting is not converted at the day's rate alone. When a movement reduces an account that holds that currency, Ledgerik values the reduction at the account's own **book average**: the base balance divided by the native balance. It applies when the account's currency is not the base currency, matches the journal's currency, and the movement reduces the account.
 
-The rule applies when three things are true at once:
+Whatever the two sides of the journal then disagree by in the base currency goes to **Exchange Gain/Loss**, with the memo `realized currency exchange gain` or `realized currency exchange loss`. Voiding a foreign transaction is priced the same way.
 
-- the account's currency is not the base currency;
-- the account's currency matches the journal's currency;
-- the movement reduces the account, so its sign is opposite to the balance it reduces.
-
-One of two things then happens.
-
-- **The reduction empties the account.** The base amount taken out is exactly the base balance still on it. So zeroing a foreign-currency account cannot leave a base-currency residue behind. That residue is the failure where an account reads zero in its own currency while still carrying a base amount, with nothing left to clear it.
-- **The reduction is partial.** The base amount is the reduction multiplied by the book average, so the average of what remains does not move.
-
-A movement that **increases** the account needs no repricing. The new units enter at the journal's rate, the account's balances grow, and its book average is recalculated from them. It moves towards the journal's rate, in proportion to how much was added.
-
-Either way, whatever the two sides of the journal disagree by in the base currency goes to **Exchange Gain/Loss**, with the memo *realized currency exchange gain* or *realized currency exchange loss*. Voiding a foreign transaction is priced the same way.
-
-[Read the full details of weighted average cost](/ledgerik/manual/currencies/weighted-average-cost/) — the three-journal worked example, the rounding rule, and what a void does to the account's average.
+[Read the full details of weighted average cost](/ledgerik/manual/currencies/weighted-average-cost/) — the two cases, the three-journal worked example, the rounding rule, and what a void does to an account's average.
