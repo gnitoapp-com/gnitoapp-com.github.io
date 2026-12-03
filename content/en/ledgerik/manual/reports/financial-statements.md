@@ -41,12 +41,6 @@ It reads top to bottom in the order the accounts are classed:
 
 Each block has its own total, and the subtotals follow from them: gross profit is income less cost of sales, and net income is what is left after expenses and other items.
 
-## Which One Answers What
-
-- *Did the books balance in this period?* — Trial Balance.
-- *What is the company worth on this date?* — Balance Sheet.
-- *Did the company make money over this period?* — Income Statement.
-
 ## Exports
 
 Each of the three exports to PDF, from the report window, once its data has loaded.

@@ -71,6 +71,4 @@ Two things worth knowing: imported invoices arrive as **drafts**, so they still 
 
 ## Where the Copies Actually Are
 
-Snapshots live in the application's support folder. The encrypted export and the automatic snapshots both belong to the machine you are on — neither is synced anywhere, and no copy leaves the computer unless you move it. [Company Files](/ledgerik/manual/company-files/) explains why the company file itself is the thing worth protecting.
-
-Backups, restoring and the encrypted **import** are free on every plan. Only two things here are **Pro**: the encrypted **export**, and the CSV **import** — see [Licensing](/ledgerik/manual/licensing/).
+No copy of a company, a snapshot or an encrypted export is synced anywhere: nothing leaves this computer unless you move it. Backups, restoring and the encrypted **import** are free on every plan. Only two things here are **Pro**: the encrypted **export**, and the CSV **import** — see [Licensing](/ledgerik/manual/licensing/).

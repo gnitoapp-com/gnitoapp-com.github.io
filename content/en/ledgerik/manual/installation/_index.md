@@ -7,7 +7,7 @@ menu: {manual: {weight: 5}}
 
 Ledgerik is a desktop application. It runs on Windows, macOS and Linux. Every release is downloadable from this website. Each platform's store carries it too.
 
-Use whichever route you prefer. It is the same application either way. Your books are never stored inside it.
+Use whichever route you prefer. It is the same application either way.
 
 ## What You Need
 
@@ -56,8 +56,6 @@ sudo snap install ledgerik
 The snap updates itself. The AppImage does not. Come back to the [Ledgerik page](/ledgerik/) when you want a newer AppImage.
 
 ## Where Your Data Lives
-
-The application holds the program. Nothing else.
 
 Your books live in `.acw` company files. You create them, and you choose where to keep them. See [Company Files](/ledgerik/manual/company-files/). Installing, upgrading or removing the application never touches them. Opening a file with a newer build can, as [Upgrading](#upgrading) explains.
 

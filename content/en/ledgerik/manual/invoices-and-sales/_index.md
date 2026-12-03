@@ -62,7 +62,7 @@ See [Journal Entries](/ledgerik/manual/journal-entries/) for what a posted entry
 
 **Void** asks for confirmation, then reverses the invoice's journal entry rather than deleting anything. The invoice keeps its number and its history, and your reports stop counting it as outstanding.
 
-A voided invoice cannot be paid, and cannot be edited back into life.
+A voided invoice cannot be paid.
 
 ## Sending an Invoice
 

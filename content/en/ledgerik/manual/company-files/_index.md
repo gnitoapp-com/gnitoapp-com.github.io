@@ -53,17 +53,13 @@ Two things follow from the second test.
 - **Opening an older file changes it.** The upgrade rewrites the schema, and it can change the way stored amounts are kept. Back the file up before you open it, if it came from elsewhere.
 - **Do not open a company file with an older Ledgerik.** A newer file is refused, and downgrading the application does not help.
 
-The point of all this is not suspicion of your own files. It is that opening a company file runs its contents through the application. An unreadable or unexpected file should fail cleanly, not half-way.
-
 ## Closing a File
 
 **File ▸ Close** closes every open window. It releases the company.
 
-The file on disk is not touched. Closing is not a save: entries are written as you make them. It is not a delete either.
+The file on disk is not touched. Closing is not a save: entries are written as you make them.
 
-Ledgerik does not remember which company you had open. After a restart it starts with no company. You open the file again.
-
-There is no recent-files list, on purpose. The application never opens a company you did not ask for.
+Ledgerik keeps no recent-files list and does not remember which company you had open: after a restart it starts with no company, and it never opens one you did not ask for.
 
 ## One Company at a Time
 

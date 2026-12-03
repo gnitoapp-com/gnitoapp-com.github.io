@@ -14,8 +14,6 @@ Each account has one role, chosen when you create it.
 - **Folder** — groups other accounts. It never takes a journal line. It exists to keep the list readable.
 - **Posting Account** — takes the journal lines. Every amount in the books lands on one of these.
 
-The form asks for a folder when you create a posting account. That is what the folder is for.
-
 ## Class and Type
 
 A posting account has two more labels.
@@ -41,8 +39,6 @@ Open **Accounts ▸ List Accounts** and choose **New**. The form asks for:
 - **Currency** — shown only when the class may hold a foreign currency, and then required.
 - **Tax Return Code** — optional, up to 100 characters: your own classification for a filing form. It is stored with the account and read by no report; it is not a sales tax rate — see [Company Settings](/ledgerik/manual/settings/).
 - **Disabled** — a switch that marks the account inactive. Every posting account has one.
-
-Only **Currency** depends on the class: it is offered for **Asset**, **Liability** and **Equity**, never for the income and expense classes, which keep the base currency. The tax return code and the disabled switch appear on every posting account.
 
 A folder needs only its name and its sequence number.
 

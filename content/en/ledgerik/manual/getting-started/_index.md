@@ -36,7 +36,7 @@ Only one company file is open at a time. Opening or creating another one closes 
 
 Until setup is finished, the home screen says setup is incomplete and shows no dashboard.
 
-Open **Company Settings ▸ Company Setup**. The tabs are meant to be taken in order, and the last one unlocks only once the first three are saved.
+Open **Company Settings ▸ Company Setup**.
 
 **Company Information** — **Company Name** is required. **Tax Number**, **Sales Tax Number**, **Address**, **Phone Number** and **Email Address** are optional. They appear on the documents you send later. Save the tab when you are done.
 
@@ -51,8 +51,6 @@ This tab stays disabled until the three before it are saved, because the chart o
 Changing a reference affects future postings only. Balances already sitting on the old account have to be moved with a journal entry. **Restore defaults** puts the standard mapping back.
 
 When the fourth tab is saved, setup is complete. The rest of the side menu becomes available.
-
-Until then the home screen keeps pointing at setup, and most side-menu entries stay disabled.
 
 ## The Home Screen
 
@@ -72,7 +70,7 @@ A period selector offers **This month**, **Last 30 days**, **Year to date** and 
 
 A hidden section stays hidden the next time you start the application.
 
-Every data section is built from bookkeeping records. On Ledgerik Basic, the home screen shows the Basic status and the way to unlock Pro instead. See [Licensing](/ledgerik/manual/licensing/).
+On Ledgerik Basic, the home screen shows the Basic status and the way to unlock Pro instead. See [Licensing](/ledgerik/manual/licensing/).
 
 ## Getting Around
 
