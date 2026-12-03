@@ -5,17 +5,15 @@ layout: manual
 menu: {manual: {weight: 20}}
 ---
 
-Every company Ledgerik keeps is one file on your disk. That file is the entire book: accounts, journals, invoices, expenses and settings. Nothing else is needed to open it somewhere else.
+Every company Ledgerik keeps is one file on your disk. That file is the entire book: accounts, journals, invoices, expenses and settings.
 
 ## One File, One Company
 
 A company file ends in `.acw`. It holds a SQLite database.
 
-The file sits in the folder you chose when you created it. Ledgerik does not copy it anywhere else. Nothing is written into the application's own folder.
+The file stays in the folder you chose. Ledgerik does not copy it anywhere else.
 
-Two things follow from that.
-
-- **The file is portable.** Copy it to another disk or another computer. Ledgerik opens it there with every entry intact.
+- **The file is portable.** Copy it to another disk or another computer while Ledgerik has it closed: the copy is an independent company, and Ledgerik opens it there with every entry intact.
 - **Your working copy is that one file.** Ledgerik sends it to no server and syncs it with nothing. If you delete it, the books are gone — unless a backup exists. Ledgerik takes automatic snapshots while a company is open, and [Company Data](/ledgerik/manual/company-data/) explains them.
 
 ## Creating a File
@@ -30,16 +28,14 @@ If a file with that name is already there, Ledgerik refuses. It does not overwri
 
 **File ▸ Open** shows a file picker titled **Open company file**. The picker is filtered to `.acw`. Choose the file and Ledgerik loads it. The company name then appears in the window header.
 
-If you cancel the picker, nothing changes.
-
-If the file cannot be opened, Ledgerik says why in one sentence.
+If the file cannot be opened, Ledgerik says why.
 
 - **The file is gone** — the path is no longer valid. The file was probably moved or deleted.
 - **The file cannot be trusted** — it exists, but it fails the checks below, so it is refused. The next section explains them.
 
 ## What a Refused File Means
 
-A company file can arrive from a colleague. It can come from a backup, a synced folder or anywhere else. So Ledgerik checks it before the rest of the application sees it.
+A company file can arrive from a colleague, a backup, a synced folder or anywhere else, so Ledgerik checks it before the rest of the application sees it.
 
 The check reads the file and does not modify it. The file must pass four tests.
 
@@ -55,26 +51,22 @@ Two things follow from the second test.
 
 ## Closing a File
 
-**File ▸ Close** closes every open window. It releases the company.
+**File ▸ Close** closes every open window and releases the company.
 
 The file on disk is not touched. Closing is not a save: entries are written as you make them.
 
-Ledgerik keeps no recent-files list and does not remember which company you had open: after a restart it starts with no company, and it never opens one you did not ask for.
+Ledgerik keeps no recent-files list and does not remember which company you had open: after a restart it starts with no company.
 
 ## One Company at a Time
 
-Only one company file is open at a time. To work on another, close the current one and open the other. Ledgerik closes the open windows first, so nothing is left pointing at the previous company.
+To work on another company, close the current one and open the other. Ledgerik closes the open windows first.
 
-Do not keep two copies of the same file and open them on two machines. That makes two books. They drift apart, because the copies do not know about each other.
-
-If you need the same company in two places, decide which copy is authoritative. Restore from a backup instead of merging by hand.
+Do not open two copies of the same file on two machines: they drift apart, because the copies do not know about each other. If you need the same company in two places, restore it from a backup instead of merging by hand.
 
 ## Moving, Copying and Renaming
 
 - **Close Ledgerik first.** The application keeps the file open while a company is loaded.
-- **Copying is safe while the file is closed.** The copy is an independent company from the moment it exists.
 - **Renaming is fine.** Reopen the renamed file afterwards. Nothing inside the file stores its own name.
-- **A restored or received file** opens through **File ▸ Open** like any other.
 
 ## Editing the File With Another Tool
 
