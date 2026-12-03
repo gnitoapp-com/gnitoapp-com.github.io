@@ -65,7 +65,7 @@ It is not a backup: a backup is for restoring, a period copy is for handing a sp
 
 Pick what you are importing, then **Choose CSV File**. The window names the columns it expects — **Expected columns: …** — before you commit, then shows a preview with its row count.
 
-Running it reports three numbers: **Imported**, **Skipped** and **Errors**, with a line per bad row: *Row 12: …*. Nothing is silently dropped.
+Running it reports three numbers: **Imported**, **Skipped** and **Errors**, with a line per bad row — `Row 12: …`. Nothing is silently dropped.
 
 Two things worth knowing: imported invoices arrive as **drafts**, so they still need finalizing to post; and imported journals are created as entries, which means they are immutable from the moment they land.
 
