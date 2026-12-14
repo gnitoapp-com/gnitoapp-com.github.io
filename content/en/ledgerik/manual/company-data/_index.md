@@ -19,24 +19,25 @@ Each snapshot is a full copy of the company file, written with SQLite's own cons
 
 ## How Many Are Kept
 
-Retention is by age, not by count:
+Retention is per company file:
 
-- the newest snapshot of each of the **last 7 days**;
-- the newest of each ISO week for the **four weeks before** that window;
-- plus anything dated after now, which only clock changes produce.
+- **Today** — the newest **5** snapshots of that file.
+- **Every earlier day** — that file's newest snapshot for that day.
 
-Older snapshots are removed as new ones arrive. A day of heavy work therefore leaves one snapshot for that day, not dozens.
+Older snapshots beyond that are removed as new ones arrive. A snapshot taken before a restore counts as an ordinary snapshot of its file, so it follows the same rule.
 
 ## Taking One by Hand and Restoring
 
-**Backup Now** takes a snapshot immediately. A backup cannot be taken with no company file open, and the window says so.
+**Backup Now** takes a snapshot immediately. It cannot be taken with no company file open.
 
-Restoring offers two different operations, and they are not interchangeable:
+The list shows snapshots from every company file kept on this computer. A restore offers one of two operations, and they are not interchangeable:
 
-- **Replace the open company file** — takes a safety snapshot of what is open now, closes it, copies the snapshot over it, and reopens. Ledgerik reports that the company file was restored from a backup. The safety snapshot is why a restore that goes wrong can still be undone.
+- **Replace the open company file** — offered only for a snapshot of the file you have open. It validates the snapshot, takes a safety snapshot of what is open now, closes it, copies the snapshot over it, and reopens. Ledgerik reports that the company file was restored from a backup. The safety snapshot counts as an ordinary snapshot of the file for retention, so a later prune can remove it.
 - **Restore as a new file** — writes the snapshot to a path you choose and opens it, leaving the current company alone. Ledgerik reports that the restored file was opened.
 
-Before either, the snapshot is validated exactly like a company file opened from disk. It must be readable SQLite, at a schema version this build understands, with its tables present and nothing but tables and indexes inside — see [Company Files](/ledgerik/manual/company-files/).
+A snapshot that is not of the open company file offers only **Restore as a new file**. When another company file is open, the dialog says why. That includes a snapshot taken before the open file was renamed.
+
+Before a snapshot is opened, it is validated exactly like a company file opened from disk. It must be readable SQLite, at a schema version this build understands, with its tables present and nothing but tables and indexes inside — see [Company Files](/ledgerik/manual/company-files/).
 
 **Delete** asks first and removes a snapshot for good.
 

@@ -23,13 +23,13 @@ Open one and the window stops at a gate that names it as part of Ledgerik Pro, w
 
 ## Activating a Licence
 
-**Help ▸ License**, or the **License** tab of **App Settings**, opens the activation dialog.
+**Help ▸ License** opens the licence dialog. The **License** tab of **App Settings** opens the same dialog from **Manage License** on Pro, or **Upgrade to Pro** on Basic.
 
-1. Buy Pro in the browser. The purchase page issues the key when it completes.
-2. Paste the key into **License Key** and press **Activate**. Ledgerik reports that Pro is active.
-3. Once activated, the dialog shows **Status**, **Issued** and **Last Validated**.
+1. Choose **Buy Ledgerik Pro**. Ledgerik opens the purchase page in your browser and puts the key in **License Key**.
+2. After the purchase completes, press **Activate**. Ledgerik reports that Pro is active and closes the dialog.
+3. On Ledgerik Pro, the **License** tab of App Settings shows **Status**, **License Key**, **Issued** and **Last Validated**.
 
-**Save the key.** You need it when you reinstall or install the app on another computer you own. The key is not stored anywhere you can retrieve it from.
+**Save the key.** You need it when you reinstall or install the app on another computer you own. While Pro is active, the **License** tab of App Settings shows the **License Key**.
 
 **Deactivate License** returns this installation to Basic. The data stays.
 

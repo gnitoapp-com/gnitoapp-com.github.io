@@ -66,16 +66,16 @@ The choice applies at once. No restart is needed. Anything not yet translated st
 
 ### License
 
-The tab shows four details:
+On Ledgerik Pro the tab shows four details:
 
 - **Status** — the licence you are on.
 - **License Key** — the key you entered.
 - **Issued** — when it was issued.
 - **Last Validated** — when it was last checked.
 
-It also has a **Manage License** button.
+It also has a **Manage License** button, which opens the licence dialog.
 
-On Ledgerik Basic the tab offers the upgrade instead. **Manage License** is still where a key is entered — see [Licensing](/ledgerik/manual/licensing/).
+On Ledgerik Basic the tab shows the Basic status and **Upgrade to Pro** instead. **Upgrade to Pro** opens the same licence dialog, where a key can be entered — see [Licensing](/ledgerik/manual/licensing/).
 
 ## Why These Settings Do Not Travel
 

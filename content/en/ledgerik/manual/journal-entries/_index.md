@@ -26,9 +26,9 @@ Every other part of the application posts journal entries: an invoice, a payment
 - **Memo** — optional, and it travels with the line.
 - **Sales Tax** — optional. Where it applies, always enter the inclusive amount: type the gross figure and Ledgerik splits out the tax.
 
-**Total Balance** sits under the lines and must read zero. It is coloured green when it does, and **Save** stays disabled until it does.
+**Total Balance** sits under the lines and reads zero when the entry balances. The figure is green when it does and red when it does not. **Save** stays available once you have changed the form. If the lines do not balance, or do not balance after conversion to the base currency, Ledgerik refuses the entry and nothing is posted.
 
-**Save as a template** stores the entry's lines for reuse — see [Journal templates](/ledgerik/manual/journal-entries/journal-templates/).
+**Template** stores the entry's lines for reuse. It is offered only while the total is zero — see [Journal templates](/ledgerik/manual/journal-entries/journal-templates/).
 
 ## The Journals List
 
@@ -46,7 +46,7 @@ A reversed entry links to its reversal, and the reversal links back, so the two 
 
 Corrections are made by voiding, never by editing. **Void** asks first, because it creates a reversing entry and cannot be undone.
 
-Then it asks for **Select Reversal Effective Date** — the date the reversing entry takes. Cancel that prompt and nothing happens: the journal is not voided.
+Then it asks for **Select Reversal Effective Date** — the date the reversing entry takes. The picker opens on the app date when its fiscal period is open. When that period is closed, it opens on the first open date after it instead. You can choose another date, but Ledgerik refuses one inside a closed fiscal period. Cancel that prompt and nothing happens: the journal is not voided.
 
 Two rules follow from what a void is.
 

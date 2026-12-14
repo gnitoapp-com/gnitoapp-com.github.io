@@ -10,7 +10,7 @@ A journal template is the lines of an entry, stored for reuse. It is not an entr
 
 ## Saving One
 
-Write the entry in **New Journal Entry** and choose **Save as a template** instead of Save. Ledgerik confirms the template was saved, and the lines are stored as they stand — accounts, sides, memos and sales tax codes.
+Write the entry in **New Journal Entry** and choose **Template** instead of **Save**. The button is offered only when the total is zero. Ledgerik confirms the template was saved, and the lines are stored as they stand — accounts, sides, memos and sales tax codes.
 
 A template keeps the shape of the entry. It does not keep the date, so the day you use it is the day it belongs to.
 
@@ -18,7 +18,7 @@ A template keeps the shape of the entry. It does not keep the date, so the day y
 
 Open a template and choose **Use this journal template**. Ledgerik opens the entry form with the lines already in place.
 
-Check them before you save. The date is empty, so you choose the day the entry belongs to. The description, the type, the currency and the lines are already there, and **Save** still waits for the balance to reach zero.
+Check them before you save. The date is empty, so you choose the day the entry belongs to. The description, the type, the currency and the lines are already there. **Save** refuses an entry that does not total zero and nothing is posted.
 
 Nothing is posted by using a template. Only saving the entry posts it, exactly as if you had typed the lines yourself.
 

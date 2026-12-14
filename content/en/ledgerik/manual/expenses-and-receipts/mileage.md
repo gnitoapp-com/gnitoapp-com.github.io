@@ -24,6 +24,8 @@ If the posting fails, the mileage entry is rolled back with it, so a journey is 
 
 ## The Mileage List
 
+Above the list, a card shows the totals for every journey in the log: the distance in units and the reimbursement in the base currency. It appears only when there is at least one mileage entry. The same total appears in the **Expenses** window, in its own card above the expense list. It adds no expense row and changes no accounting figure.
+
 Each row shows the date, the purpose, the distance and the amount. **Delete** asks first, naming the journey, and then voids the journal entry the mileage posted — the same correction an expense gets, for the same reason.
 
 ## Billable Mileage

@@ -64,7 +64,7 @@ After all its lines are posted, a journal whose base total is not zero gets one 
 
 **Exchange Gain/Loss** is a company account reference, not a fixed account name. It is whichever account the **Accounts** tab of company setup maps to that reference, and it is an Income-class account by default.
 
-Every line is rounded in its own currency's minor unit. The gain or loss line is sized from the rounded lines, so the journal balances to the cent.
+Native amounts round to the journal currency's minor unit; base amounts converted at the rate round to the base currency's. A book-average reduction keeps the average's result. The gain or loss line closes the posted base difference, so the journal balances exactly.
 
 ## Voiding a Foreign Transaction
 

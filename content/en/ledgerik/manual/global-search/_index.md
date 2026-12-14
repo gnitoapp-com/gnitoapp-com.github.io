@@ -18,7 +18,7 @@ Four kinds of record:
 - **accounts**
 - **journals**
 
-The field's own hint names the same four.
+The field's own hint names all four kinds, including on Ledgerik Basic.
 
 A search returns at most **eight results per kind**, so a broad word stays readable rather than filling the window. Results are grouped under those four headings, in that order.
 

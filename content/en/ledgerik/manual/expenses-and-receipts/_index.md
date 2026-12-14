@@ -33,13 +33,17 @@ Both are recorded on the expense, and both are shown in the list. Neither one ac
 
 ## The Expense List
 
-Each row shows the date, the merchant, the account and the amount. **Attach** opens the receipts for that expense, and the row's delete action removes it.
+Each row shows the date, the merchant and the amount. A row that is not **Billed** offers **Edit**; **Receipts** opens its receipts; **Delete** removes it.
+
+**Edit** opens the form titled **Edit Expense**, with the expense's fields filled in, including **Paid From** and **Rate to {currency}** read from its journal. Choose **Update** to save. If the date, amount, account, currency, tax code, exchange rate or **Paid From** account changed, Ledgerik posts a replacement journal and voids the original. Changing the merchant, client, project, notes, billable flag or markup updates the record only and leaves the journal untouched.
+
+A **Billed** expense cannot be edited or deleted: its row has no **Edit** action, and Ledgerik refuses both operations.
 
 Deleting an expense asks first, naming the merchant, and then voids the journal entry the expense posted. Its receipts go with it: each one is deleted first, rows and files, and the Audit Log records every removal. The books are corrected rather than trimmed, so an expense that was already reported on is still visible in the journal as a voided entry — see [Journal Entries](/ledgerik/manual/journal-entries/).
 
 ## Mileage
 
-**Expenses ▸ Mileage Log** records journeys claimed as expenses, with their own journal posting. See [Mileage](/ledgerik/manual/expenses-and-receipts/mileage/).
+**Expenses ▸ Mileage Log** records journeys claimed as expenses, with their own journal posting. When there are mileage entries, a separate card above the expense list shows their total distance and reimbursement; it adds no expense row and changes no accounting figure. See [Mileage](/ledgerik/manual/expenses-and-receipts/mileage/).
 
 ## What Expenses Affect
 

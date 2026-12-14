@@ -21,6 +21,12 @@ An estimate is a quote. It runs through its own list, and it can be turned into 
 
 **Preview** renders the estimate as the client will receive it.
 
+## Editing a Draft
+
+A **Draft** row offers **Edit**. The editor opens titled **Edit Estimate**, with the contact, currency, rate, dates, discount, notes and lines filled in. Change what you need and choose **Update**; Ledgerik saves the estimate and reports that it was updated.
+
+Only a draft can be edited. **Sent**, **Accepted**, **Declined**, **Expired** and **Invoiced** estimates have no **Edit** action.
+
 ## Statuses
 
 - **Draft** — being written.
